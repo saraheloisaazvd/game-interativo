@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz: História do Brasil</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <header class="bg-success text-white text-center p-4">
+        <h1>Quiz Interativo – História do Brasil</h1>
+        <p>Teste seus conhecimentos!</p>
+    </header>
+
+    <main class="container my-5">
+
+        <section class="card p-4 shadow">
+            <h2 class="mb-4">Responda as perguntas abaixo</h2>
+
+            <form id="quizForm">
+
+                <!-- Pergunta 1 - RADIO -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold">1. Em que ano ocorreu a Proclamação da República?</label>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q1" value="0">
+                        <label class="form-check-label">1822</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q1" value="1">
+                        <label class="form-check-label">1889</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q1" value="0">
+                        <label class="form-check-label">1922</label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 2 - CHECKBOX -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold">
+                        2. Quais destes povos indígenas viviam no território brasileiro antes da chegada dos portugueses?
+                    </label>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="q2" value="1">
+                        <label class="form-check-label">Tupis</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="q2" value="1">
+                        <label class="form-check-label">Guaranis</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="q2" value="0">
+                        <label class="form-check-label">Vikings</label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 3 - SELECT -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold">
+                        3. Quem foi o primeiro Imperador do Brasil?
+                    </label>
+
+                    <select name="q3" class="form-select">
+                        <option value="">Selecione uma opção</option>
+                        <option value="Dom Pedro I">Dom Pedro I</option>
+                        <option value="Dom Pedro II">Dom Pedro II</option>
+                        <option value="Marechal Deodoro">Marechal Deodoro</option>
+                        <option value="Tiradentes">Tiradentes</option>
+                    </select>
+                </div>
+
+                <!-- Pergunta 4 - RADIO -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold">4. Quem liderou a Inconfidência Mineira?</label>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q4" value="1">
+                        <label class="form-check-label">Tiradentes</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q4" value="0">
+                        <label class="form-check-label">Dom João VI</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q4" value="0">
+                        <label class="form-check-label">José Bonifácio</label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 5 - SELECT -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold">
+                        5. Qual era a principal atividade econômica do Brasil Colônia no século XVI?
+                    </label>
+
+                    <select name="q5" class="form-select">
+                        <option value="">Selecione...</option>
+                        <option value="1">Produção de açúcar</option>
+                        <option value="0">Exploração de ouro</option>
+                        <option value="0">Cultivo de café</option>
+                    </select>
+                </div>
+
+                <!-- Pergunta 6 - SELECT -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold">6. Quem proclamou a Independência do Brasil?</label>
+
+                    <select name="q6" class="form-select">
+                        <option value="">Selecione...</option>
+                        <option value="1">Dom Pedro I</option>
+                        <option value="0">Dom João VI</option>
+                        <option value="0">José Bonifácio</option>
+                    </select>
+                </div>
+
+                <!-- Pergunta 7 - CHECKBOX -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold">
+                        7. Quais países participaram da Guerra do Paraguai ao lado do Brasil?
+                    </label>
+
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" name="q7" value="1">
+                        <label class="form-check-label">Argentina</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" name="q7" value="1">
+                        <label class="form-check-label">Uruguai</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" name="q7" value="0">
+                        <label class="form-check-label">Bolívia</label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 8 - RADIO -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold">8. Em que ano ocorreu a Independência do Brasil?</label>
+
+                    <div class="form-check">
+                        <input type="radio" name="q8" class="form-check-input" value="1">
+                        <label class="form-check-label">1822</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input type="radio" name="q8" class="form-check-input" value="0">
+                        <label class="form-check-label">1889</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input type="radio" name="q8" class="form-check-input" value="0">
+                        <label class="form-check-label">1808</label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 9 - SELECT -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold">
+                        9. Qual desses movimentos ocorreu durante o período da Ditadura Militar?
+                    </label>
+
+                    <select name="q9" class="form-select">
+                        <option value="">Selecione...</option>
+                        <option value="1">Diretas Já</option>
+                        <option value="0">Guerra de Canudos</option>
+                        <option value="0">Revolta da Vacina</option>
+                    </select>
+                </div>
+
+                <!-- Pergunta 10 - SELECT -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold">
+                        10. Quem foi o presidente do Brasil durante o Plano Real (1994)?
+                    </label>
+
+                    <select name="q10" class="form-select">
+                        <option value="">Selecione...</option>
+                        <option value="1">Itamar Franco</option>
+                        <option value="0">Fernando Collor</option>
+                        <option value="0">Lula</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-success w-100 mt-3">Enviar Respostas</button>
+            </form>
+        </section>
+
+        <section id="resultado" class="mt-5"></section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center p-3">
+        <p>Desenvolvido para atividade de Front-End – História do Brasil</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
